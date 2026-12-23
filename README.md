@@ -10,7 +10,7 @@ Data scientist and indie developer in Vancouver. Master of Data Science (UBC), B
 - **[Steward](https://github.com/dominic-lam/steward)**: a macOS menu bar app for claude.ai with a usage meter and a conversation manager.
 - **[magicbar](https://github.com/dominic-lam/magicbar)**: a macOS menu bar battery warner for Apple's Magic keyboard, mouse and trackpad.
 - **[ext-reload](https://github.com/dominic-lam/ext-reload)**: reloads an unpacked Chrome extension from the command line, so your coding agent never has to ask you to press Reload.
-- **[vancrime](https://github.com/dominic-lam/vancrime)**: an auto-refreshing Vancouver crime map. Static Leaflet plus a GitHub Actions cron, no server.
+- **[vancrime](https://github.com/dominic-lam/vancrime)**: a Vancouver crime map in React and TypeScript. Filter, map and scroll every public police record since 2003, over 960,000 of them, with no server. Refreshes itself every week.
 
 ## Research
 
